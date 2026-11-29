@@ -1,0 +1,1 @@
+{"url":"https://www.eia.gov/electricity/930-api/region_data/series_data?respondent%5B0%5D=ERCO&type%5B0%5D=D&start=11222026+23%3A00%3A00&end=11292026+23%3A00%3A00&frequency=hourly&timezone=UTC","sha256":"ebaf3f4d68e2cea0e9899d830148d795999704e22d67f84f264020e65825cc18","firstFetchedAt":"2026-11-29T23:24:09Z","fetchedAt":"2026-11-29T23:24:09Z"}
