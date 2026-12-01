@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "status": "passed",
-  "startedAt": "2026-11-30T11:37:05.119531+00:00",
-  "completedAt": "2026-11-30T11:40:22.338135+00:00",
+  "status": "failed",
+  "startedAt": "2026-12-01T19:17:56.537709+00:00",
+  "completedAt": "2026-12-01T19:19:50.704203+00:00",
   "lastSuccessAt": "2026-11-30T11:40:22.338135+00:00",
-  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/46410545700",
-  "checkedSnapshotAt": "2026-11-30T04:25:17.764Z",
+  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/46724127139",
+  "checkedSnapshotAt": "2026-12-01T06:16:41.746Z",
   "checks": [
     {
       "id": "restored_data",
@@ -13,21 +13,45 @@
     },
     {
       "id": "industry_source_replay",
-      "startedAt": "2026-11-30T11:37:05.261309+00:00",
-      "status": "passed",
-      "exitCode": 0,
-      "completedAt": "2026-11-30T11:40:22.338115+00:00"
+      "startedAt": "2026-12-01T19:17:56.667808+00:00",
+      "status": "failed",
+      "exitCode": 1,
+      "error": "来源或计算重放未通过；失败明细见检查报告和运行日志。",
+      "completedAt": "2026-12-01T19:19:50.704180+00:00"
     }
   ],
   "scope": "行业公开来源抽查和计算重放；不验证投资收益，也不代表所有历史点都逐点通过。",
   "sampleCounts": {
-    "automaticSamples": 420,
-    "currentSourceReplaySamples": 337,
-    "previousSourceReplaySamples": 83,
+    "automaticSamples": 417,
+    "currentSourceReplaySamples": 330,
+    "previousSourceReplaySamples": 87,
     "manualFactLedgerSamples": 18,
-    "failedSamples": 0,
+    "failedSamples": 3,
     "unavailableSamples": 0
   },
-  "failures": [],
-  "unavailableSources": []
+  "failures": [
+    {
+      "metricId": "CENSUS.private_power_construction",
+      "periodEnd": "2026-09-30",
+      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PRPWRCONS",
+      "version": "f1e761fcb4e55daaadf688e6c3331e8b559ea1e3b3d2482294ec2eade09f05a8",
+      "error": "AssertionError: "
+    },
+    {
+      "metricId": "CENSUS.private_communications_construction",
+      "periodEnd": "2026-09-30",
+      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PRCMUCONS",
+      "version": "b7871293bd009229d390e41d19d9bae51b3ecdd6d2227edfb4b8aa01a832a6aa",
+      "error": "AssertionError: "
+    },
+    {
+      "metricId": "CENSUS.private_manufacturing_construction",
+      "periodEnd": "2026-09-30",
+      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PRMFGCONS",
+      "version": "dedf39604dfe8a14b0f4a30055fb37f5035485e3349b0f08bb2bfb4a764a8234",
+      "error": "AssertionError: "
+    }
+  ],
+  "unavailableSources": [],
+  "error": "本次核验未通过，详见逐项结果。"
 }
