@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "status": "passed",
-  "startedAt": "2026-12-03T00:31:03.334346+00:00",
-  "completedAt": "2026-12-03T00:33:46.760909+00:00",
-  "lastSuccessAt": "2026-12-03T00:33:46.760909+00:00",
-  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/47003531120",
-  "checkedSnapshotAt": "2026-12-02T02:59:47.799Z",
+  "startedAt": "2026-12-04T03:17:49.073485+00:00",
+  "completedAt": "2026-12-04T03:20:42.297828+00:00",
+  "lastSuccessAt": "2026-12-04T03:20:42.297828+00:00",
+  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/47257157426",
+  "checkedSnapshotAt": "2026-12-04T03:11:08.204Z",
   "checks": [
     {
       "id": "restored_data",
@@ -13,17 +13,17 @@
     },
     {
       "id": "industry_source_replay",
-      "startedAt": "2026-12-03T00:31:03.487815+00:00",
+      "startedAt": "2026-12-04T03:17:49.264441+00:00",
       "status": "passed",
       "exitCode": 0,
-      "completedAt": "2026-12-03T00:33:46.760886+00:00"
+      "completedAt": "2026-12-04T03:20:42.297804+00:00"
     }
   ],
   "scope": "行业公开来源抽查和计算重放；不验证投资收益，也不代表所有历史点都逐点通过。",
   "sampleCounts": {
     "automaticSamples": 420,
-    "currentSourceReplaySamples": 330,
-    "previousSourceReplaySamples": 90,
+    "currentSourceReplaySamples": 327,
+    "previousSourceReplaySamples": 93,
     "manualFactLedgerSamples": 18,
     "failedSamples": 0,
     "unavailableSamples": 0
