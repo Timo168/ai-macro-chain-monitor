@@ -1,0 +1,1 @@
+{"url":"https://www.eia.gov/electricity/930-api/region_data/series_data?respondent%5B0%5D=PJM&type%5B0%5D=D&start=11302026+22%3A00%3A00&end=12072026+22%3A00%3A00&frequency=hourly&timezone=UTC","sha256":"3dc35c9056082560e42869a1638bb70b09cc99a41e84c529395458e00946e857","firstFetchedAt":"2026-12-07T22:47:58Z","fetchedAt":"2026-12-07T22:47:58Z"}
