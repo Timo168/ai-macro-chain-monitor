@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "status": "partial",
-  "startedAt": "2026-12-07T11:35:00.227501+00:00",
-  "completedAt": "2026-12-07T11:37:19.002987+00:00",
+  "startedAt": "2026-12-08T13:15:44.049746+00:00",
+  "completedAt": "2026-12-08T13:17:46.656591+00:00",
   "lastSuccessAt": "2026-12-05T10:45:32.430132+00:00",
-  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/47811126515",
-  "checkedSnapshotAt": "2026-12-07T09:07:39.016Z",
+  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/48067682489",
+  "checkedSnapshotAt": "2026-12-08T12:52:16.962Z",
   "checks": [
     {
       "id": "restored_data",
@@ -13,58 +13,23 @@
     },
     {
       "id": "industry_source_replay",
-      "startedAt": "2026-12-07T11:35:00.353141+00:00",
+      "startedAt": "2026-12-08T13:15:44.263156+00:00",
       "status": "partial",
       "exitCode": 0,
-      "completedAt": "2026-12-07T11:37:19.002964+00:00"
+      "completedAt": "2026-12-08T13:17:46.656569+00:00"
     }
   ],
   "scope": "行业公开来源抽查和计算重放；不验证投资收益，也不代表所有历史点都逐点通过。",
   "sampleCounts": {
-    "automaticSamples": 414,
-    "currentSourceReplaySamples": 331,
-    "previousSourceReplaySamples": 83,
+    "automaticSamples": 419,
+    "currentSourceReplaySamples": 332,
+    "previousSourceReplaySamples": 87,
     "manualFactLedgerSamples": 18,
     "failedSamples": 0,
-    "unavailableSamples": 6
+    "unavailableSamples": 1
   },
   "failures": [],
   "unavailableSources": [
-    {
-      "metricId": "AMKR.advanced_products_revenue",
-      "periodEnd": "2025-06-30",
-      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-second-quarter-2025",
-      "version": "49bf8414505c9fb1af892a83b0fa57005b98eda948de89b42101442df526d0a6",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "AMKR.company_revenue",
-      "periodEnd": "2025-06-30",
-      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-second-quarter-2025",
-      "version": "49bf8414505c9fb1af892a83b0fa57005b98eda948de89b42101442df526d0a6",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "AMKR.gross_margin",
-      "periodEnd": "2025-06-30",
-      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-second-quarter-2025",
-      "version": "49bf8414505c9fb1af892a83b0fa57005b98eda948de89b42101442df526d0a6",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "AMKR.materials_cost_share",
-      "periodEnd": "2025-06-30",
-      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-second-quarter-2025",
-      "version": "49bf8414505c9fb1af892a83b0fa57005b98eda948de89b42101442df526d0a6",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "AMKR.capex",
-      "periodEnd": "2025-06-30",
-      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-second-quarter-2025",
-      "version": "0da5d0a94daf0b0e837c0493d864a94784e917d2606c9c9032b222a3228b96ae",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
     {
       "metricId": "AMKR.capex",
       "periodEnd": "2026-09-30",
