@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "status": "partial",
-  "startedAt": "2026-12-11T18:13:22.394226+00:00",
-  "completedAt": "2026-12-11T18:16:54.042882+00:00",
-  "lastSuccessAt": "2026-12-05T10:45:32.430132+00:00",
-  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/48844235852",
-  "checkedSnapshotAt": "2026-12-11T17:25:09.366Z",
+  "status": "passed",
+  "startedAt": "2026-12-12T16:56:51.006433+00:00",
+  "completedAt": "2026-12-12T17:00:12.758907+00:00",
+  "lastSuccessAt": "2026-12-12T17:00:12.758907+00:00",
+  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/49000311790",
+  "checkedSnapshotAt": "2026-12-12T07:57:58.221Z",
   "checks": [
     {
       "id": "restored_data",
@@ -13,30 +13,21 @@
     },
     {
       "id": "industry_source_replay",
-      "startedAt": "2026-12-11T18:13:22.536316+00:00",
-      "status": "partial",
+      "startedAt": "2026-12-12T16:56:51.105045+00:00",
+      "status": "passed",
       "exitCode": 0,
-      "completedAt": "2026-12-11T18:16:54.042861+00:00"
+      "completedAt": "2026-12-12T17:00:12.758880+00:00"
     }
   ],
   "scope": "行业公开来源抽查和计算重放；不验证投资收益，也不代表所有历史点都逐点通过。",
   "sampleCounts": {
-    "automaticSamples": 419,
-    "currentSourceReplaySamples": 321,
-    "previousSourceReplaySamples": 98,
+    "automaticSamples": 420,
+    "currentSourceReplaySamples": 336,
+    "previousSourceReplaySamples": 84,
     "manualFactLedgerSamples": 18,
     "failedSamples": 0,
-    "unavailableSamples": 1
+    "unavailableSamples": 0
   },
   "failures": [],
-  "unavailableSources": [
-    {
-      "metricId": "AMKR.capex",
-      "periodEnd": "2026-09-30",
-      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-third-quarter-2026",
-      "version": "26cea83b2ffac41f3129aa0e8998ca99dcc823362016743fcbbeb545bdf4ee9c",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    }
-  ],
-  "error": "部分官方来源暂时无法访问，待下次复核。"
+  "unavailableSources": []
 }
