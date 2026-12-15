@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "status": "partial",
-  "startedAt": "2026-12-14T17:27:50.303355+00:00",
-  "completedAt": "2026-12-14T17:29:47.662995+00:00",
+  "status": "failed",
+  "startedAt": "2026-12-15T21:43:59.612191+00:00",
+  "completedAt": "2026-12-15T21:47:44.023270+00:00",
   "lastSuccessAt": "2026-12-13T16:04:21.582216+00:00",
-  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/49347183676",
-  "checkedSnapshotAt": "2026-12-14T04:36:54.897Z",
+  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/49654070724",
+  "checkedSnapshotAt": "2026-12-15T15:42:04.069Z",
   "checks": [
     {
       "id": "restored_data",
@@ -13,86 +13,31 @@
     },
     {
       "id": "industry_source_replay",
-      "startedAt": "2026-12-14T17:27:50.403691+00:00",
-      "status": "partial",
-      "exitCode": 0,
-      "completedAt": "2026-12-14T17:29:47.662969+00:00"
+      "startedAt": "2026-12-15T21:43:59.756999+00:00",
+      "status": "failed",
+      "exitCode": 1,
+      "error": "来源或计算重放未通过；失败明细见检查报告和运行日志。",
+      "completedAt": "2026-12-15T21:47:44.023252+00:00"
     }
   ],
   "scope": "行业公开来源抽查和计算重放；不验证投资收益，也不代表所有历史点都逐点通过。",
   "sampleCounts": {
-    "automaticSamples": 411,
-    "currentSourceReplaySamples": 321,
-    "previousSourceReplaySamples": 90,
+    "automaticSamples": 419,
+    "currentSourceReplaySamples": 333,
+    "previousSourceReplaySamples": 86,
     "manualFactLedgerSamples": 18,
-    "failedSamples": 0,
-    "unavailableSamples": 9
+    "failedSamples": 1,
+    "unavailableSamples": 0
   },
-  "failures": [],
-  "unavailableSources": [
+  "failures": [
     {
-      "metricId": "ASE.atm_revenue",
-      "periodEnd": "2024-03-31",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/ase-technology-holding-co-ltd-reports-its-unaudited-consolidated-financial-results-for-the-first-quarter-of-2024-302126939.html",
-      "version": "315b7d3682593cb1e633f7a0c5f44f8b0e7f4c56495870a2158acc126695a9e6",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "ASE.atm_revenue",
-      "periodEnd": "2025-06-30",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/ase-technology-holding-co-ltd-reports-its-unaudited-consolidated-financial-results-for-the-second-quarter-of-2025-302518315.html",
-      "version": "99feb588d7cc3c9c2a77d7272f978e6039cc5fa8c019f3705f6e37d2ef954d23",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "ASE.atm_revenue",
-      "periodEnd": "2026-09-30",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/ase-technology-holding-co-ltd-reports-its-unaudited-consolidated-financial-results-for-the-third-quarter-of-2026-302923021.html",
-      "version": "1277fe74ae7dc373f3f91ce552a73bab5aaea0bcf6c5e4e75bf7b86f1a3beec6",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "ASE.company_revenue",
-      "periodEnd": "2024-03-31",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/ase-technology-holding-co-ltd-reports-its-unaudited-consolidated-financial-results-for-the-first-quarter-of-2024-302126939.html",
-      "version": "6943ced6ff9480c0f306d9f3d2db2497986f8d446dd5899f76b620a8ad334136",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "ASE.company_revenue",
-      "periodEnd": "2025-06-30",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/ase-technology-holding-co-ltd-reports-its-unaudited-consolidated-financial-results-for-the-second-quarter-of-2025-302518315.html",
-      "version": "451eff70c6e15bde10a3e7122a6c3c86f637a4e520f0513b4706493ac0cc2a96",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "ASE.company_revenue",
-      "periodEnd": "2026-09-30",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/ase-technology-holding-co-ltd-reports-its-unaudited-consolidated-financial-results-for-the-third-quarter-of-2026-302923021.html",
-      "version": "b649b053cb148bd70270b62d68908a3f98422e545e2832aeb5f046253eacf645",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "ASE.atm_margin",
-      "periodEnd": "2024-03-31",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/ase-technology-holding-co-ltd-reports-its-unaudited-consolidated-financial-results-for-the-first-quarter-of-2024-302126939.html",
-      "version": "bc7172fe586f17711f06225b764213949dbf52f0eba74266600435414c537c2b",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "ASE.atm_margin",
-      "periodEnd": "2025-06-30",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/ase-technology-holding-co-ltd-reports-its-unaudited-consolidated-financial-results-for-the-second-quarter-of-2025-302518315.html",
-      "version": "211543618531db6e04d0e2c4147f20b64036ce1ff8363ddb0c87ab5fd32543e2",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
-    },
-    {
-      "metricId": "ASE.atm_margin",
-      "periodEnd": "2026-09-30",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/ase-technology-holding-co-ltd-reports-its-unaudited-consolidated-financial-results-for-the-third-quarter-of-2026-302923021.html",
-      "version": "4ed2c3df9e63e2aca0cf35dd5fdb0e3dbb93b5c6724e29512b88ab12563229f0",
-      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
+      "metricId": "POWER.equipment_price",
+      "periodEnd": "2026-10-31",
+      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPU117409",
+      "version": "90bfef2d082e271e9da4edf5a5935023802d44c0acc498e03e5de0760005e263",
+      "error": "AssertionError: "
     }
   ],
-  "error": "部分官方来源暂时无法访问，待下次复核。"
+  "unavailableSources": [],
+  "error": "本次核验未通过，详见逐项结果。"
 }
