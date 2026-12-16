@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "status": "failed",
-  "startedAt": "2026-12-15T21:43:59.612191+00:00",
-  "completedAt": "2026-12-15T21:47:44.023270+00:00",
-  "lastSuccessAt": "2026-12-13T16:04:21.582216+00:00",
-  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/49654070724",
-  "checkedSnapshotAt": "2026-12-15T15:42:04.069Z",
+  "status": "passed",
+  "startedAt": "2026-12-16T13:32:03.111150+00:00",
+  "completedAt": "2026-12-16T13:34:20.388802+00:00",
+  "lastSuccessAt": "2026-12-16T13:34:20.388802+00:00",
+  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/49807740797",
+  "checkedSnapshotAt": "2026-12-16T12:45:02.096Z",
   "checks": [
     {
       "id": "restored_data",
@@ -13,31 +13,21 @@
     },
     {
       "id": "industry_source_replay",
-      "startedAt": "2026-12-15T21:43:59.756999+00:00",
-      "status": "failed",
-      "exitCode": 1,
-      "error": "来源或计算重放未通过；失败明细见检查报告和运行日志。",
-      "completedAt": "2026-12-15T21:47:44.023252+00:00"
+      "startedAt": "2026-12-16T13:32:03.253600+00:00",
+      "status": "passed",
+      "exitCode": 0,
+      "completedAt": "2026-12-16T13:34:20.388782+00:00"
     }
   ],
   "scope": "行业公开来源抽查和计算重放；不验证投资收益，也不代表所有历史点都逐点通过。",
   "sampleCounts": {
-    "automaticSamples": 419,
-    "currentSourceReplaySamples": 333,
-    "previousSourceReplaySamples": 86,
+    "automaticSamples": 420,
+    "currentSourceReplaySamples": 330,
+    "previousSourceReplaySamples": 90,
     "manualFactLedgerSamples": 18,
-    "failedSamples": 1,
+    "failedSamples": 0,
     "unavailableSamples": 0
   },
-  "failures": [
-    {
-      "metricId": "POWER.equipment_price",
-      "periodEnd": "2026-10-31",
-      "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPU117409",
-      "version": "90bfef2d082e271e9da4edf5a5935023802d44c0acc498e03e5de0760005e263",
-      "error": "AssertionError: "
-    }
-  ],
-  "unavailableSources": [],
-  "error": "本次核验未通过，详见逐项结果。"
+  "failures": [],
+  "unavailableSources": []
 }
