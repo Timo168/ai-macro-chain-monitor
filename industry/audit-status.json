@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "status": "partial",
-  "startedAt": "2026-12-30T09:26:01.657850+00:00",
-  "completedAt": "2026-12-30T09:27:59.233474+00:00",
+  "startedAt": "2026-12-31T09:30:36.178172+00:00",
+  "completedAt": "2026-12-31T09:32:50.949359+00:00",
   "lastSuccessAt": "2026-12-20T08:15:15.372269+00:00",
-  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/52719847375",
-  "checkedSnapshotAt": "2026-12-30T02:55:38.398Z",
+  "runUrl": "https://github.com/Timo168/ai-macro-chain-monitor/actions/runs/52939286824",
+  "checkedSnapshotAt": "2026-12-31T09:11:34.095Z",
   "checks": [
     {
       "id": "restored_data",
@@ -13,28 +13,56 @@
     },
     {
       "id": "industry_source_replay",
-      "startedAt": "2026-12-30T09:26:01.795054+00:00",
+      "startedAt": "2026-12-31T09:30:36.362189+00:00",
       "status": "partial",
       "exitCode": 0,
-      "completedAt": "2026-12-30T09:27:59.233452+00:00"
+      "completedAt": "2026-12-31T09:32:50.949332+00:00"
     }
   ],
   "scope": "行业公开来源抽查和计算重放；不验证投资收益，也不代表所有历史点都逐点通过。",
   "sampleCounts": {
-    "automaticSamples": 419,
-    "currentSourceReplaySamples": 330,
-    "previousSourceReplaySamples": 89,
+    "automaticSamples": 415,
+    "currentSourceReplaySamples": 335,
+    "previousSourceReplaySamples": 80,
     "manualFactLedgerSamples": 18,
     "failedSamples": 0,
-    "unavailableSamples": 1
+    "unavailableSamples": 5
   },
   "failures": [],
   "unavailableSources": [
     {
+      "metricId": "AMKR.advanced_products_revenue",
+      "periodEnd": "2026-09-30",
+      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-third-quarter-2026",
+      "version": "f0a2e5b62a6f35338f363779745cb8daf31f6dc524e70def0eed4c7a4bdb7605",
+      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
+    },
+    {
+      "metricId": "AMKR.company_revenue",
+      "periodEnd": "2026-09-30",
+      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-third-quarter-2026",
+      "version": "f0a2e5b62a6f35338f363779745cb8daf31f6dc524e70def0eed4c7a4bdb7605",
+      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
+    },
+    {
+      "metricId": "AMKR.gross_margin",
+      "periodEnd": "2026-09-30",
+      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-third-quarter-2026",
+      "version": "f0a2e5b62a6f35338f363779745cb8daf31f6dc524e70def0eed4c7a4bdb7605",
+      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
+    },
+    {
+      "metricId": "AMKR.materials_cost_share",
+      "periodEnd": "2026-09-30",
+      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-third-quarter-2026",
+      "version": "f0a2e5b62a6f35338f363779745cb8daf31f6dc524e70def0eed4c7a4bdb7605",
+      "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
+    },
+    {
       "metricId": "AMKR.capex",
       "periodEnd": "2026-09-30",
       "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-third-quarter-2026",
-      "version": "d2f9992872005414cb1dc11d504c50ed717ef8275bfdaf456d882d07dcc4c043",
+      "version": "ec915d87aaa54fcd0054b92a1c745591caef20b652c922daa991d5ecb509cce5",
       "error": "SourceUnavailable: 来源请求失败 HTTP/网络错误；保留上次成功版本"
     }
   ],
